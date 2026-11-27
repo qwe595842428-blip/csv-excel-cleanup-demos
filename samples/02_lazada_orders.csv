@@ -1,0 +1,9 @@
+﻿Lazada Order Export (FICTIONAL DEMO DATA — not real transactions)
+Order ID,Order Date,Item,Qty,Paid Amount,Customer
+LZ-10031,03/10/2026,Wooden Shelf 3-tier,1,"89.00",M. Weber
+LZ-10044,04/10/2026,Desktop Organizer White,2,90,Ali H.
+LZ-10044,2026-10-04,Desktop Organizer (White),2,90.00,Ali H.
+
+LZ-10058,Oct 6 2026,LED Desk Lamp,1,89.00,Nordic Build Purchasing
+LZ-10062,2026/10/12,Cable Organizer Kit,5,149.5,Cafe Roma SRL
+LZ-10070,2026-10-15,Wooden Shelf 3-tier,2,178,Elena Petrova
